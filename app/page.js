@@ -9,7 +9,7 @@ export default function Home() {
         <div className="bg-white rounded-xl shadow-sm p-8 mb-6">
           <h1 className="text-4xl font-bold text-gray-800 mb-2">Hi, I'm Arjit 👋</h1>
           <p className="text-gray-500 text-lg mb-6">
-            Full stack developer based in India. I build web apps and write about tech.
+            Full stack developer based in India. I build web apps.
           </p>
           <div className="flex gap-4">
             <Link href="/blog" className="bg-blue-600 text-white px-5 py-2 rounded-lg hover:bg-blue-700 transition">
@@ -47,8 +47,7 @@ export default function Home() {
           <h2 className="text-xl font-bold text-gray-800 mb-4">Projects</h2>
           <div className="flex flex-col gap-4">
             {[
-              { name: "This Portfolio", desc: "Built with Next.js, Supabase and Tailwind CSS", link: "#" },
-              { name: "Project 2", desc: "Short description of your project", link: "#" },
+              { name: "This Portfolio", desc: "Built with Next.js, Supabase and Tailwind CSS", link: "#" }
             ].map(project => (
               <div key={project.name} className="border border-gray-100 rounded-lg p-4 hover:shadow-sm transition">
                 <div className="flex justify-between items-start">
