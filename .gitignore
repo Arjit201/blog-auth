@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# environment variables - NEVER commit these
+.env.local
+.env
+
+# Next.js build output
+.next/
+out/
+
+# misc
+.DS_Store
+*.pem
+npm-debug.log*
